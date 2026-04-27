@@ -1,4 +1,4 @@
-import  Offer  from "../models/Offer.models.js";
+import Offer from "../models/offer.models.js";
 // ===============================
 // Create Offer
 // ===============================

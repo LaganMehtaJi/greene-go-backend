@@ -1,7 +1,7 @@
 import express from "express";
 const router = express.Router();
 
-import * as offerController from "../controllers/Offer.controllers.js";
+import * as offerController from "../controllers/offer.controllers.js";
 
 // Create Offer (Admin)
 router.post("/create", offerController.createOffer);

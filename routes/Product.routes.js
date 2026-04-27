@@ -7,7 +7,7 @@ import {
   getProductById,
   updateProduct,
   deleteProduct,
-} from "../controllers/Product.cotrollers.js";
+} from "../controllers/Product.controllers.js";
 
 const router = express.Router();
 
